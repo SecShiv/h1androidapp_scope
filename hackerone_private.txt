@@ -161,7 +161,6 @@ https://hackerone.com/5b6001b0-6088-4c54-bf81-01cfe3c12921/embedded_submissions/
 https://hackerone.com/5c04027d-ddff-41d2-8bec-67c6dfc19a57/embedded_submissions/new
 https://hackerone.com/5c435b3b-8d83-4219-b470-3c47ca8f5640/embedded_submissions/new?locale=en
 https://hackerone.com/5c958790-e192-4c6d-a4ae-2ee0d6868f53/embedded_submissions/new
-https://hackerone.com/5d52f1b8-1235-48a9-ad13-32f4b5c4c396/embedded_submissions/new?locale=en
 https://hackerone.com/5d7db808-d531-4f28-a534-38e2cfaa3495/embedded_submissions/new
 https://hackerone.com/5ec9f878-4178-4e37-9518-e53380fe6b87/embedded_submissions/new
 https://hackerone.com/5faab82a-1e41-499d-bacf-ccdde8c14dac/embedded_submissions/new
@@ -298,7 +297,6 @@ https://hackerone.com/a15ee773-fdbf-4a7b-9942-43bec427b5ea/embedded_submissions/
 https://hackerone.com/a1a8c149-2765-43a8-ba68-a53c7970c869/embedded_submissions/new
 https://hackerone.com/a22d056b-0a3a-4bf2-89c6-39301dffa0df/embedded_submissions/new
 https://hackerone.com/a2470075-f509-4046-a120-3184be3b6a07/embedded_submissions/new
-https://hackerone.com/a4226e45-05f3-439a-8fd2-17d316e480bb/embedded_submissions/new?locale=en
 https://hackerone.com/a43d5a2c-3aa8-4e59-a5d6-2f11f7c2fff4/embedded_submissions/new?locale=en
 https://hackerone.com/a43d5a2c-3aa8-4e59-a5d6-2f11f7c2fff4/embedded_submissions/new?locale=en%5C
 https://hackerone.com/a43d5a2c-3aa8-4e59-a5d6-2f11f7c2fff4/embedded_submissions/new?locale=fr%5C%5C%5C
